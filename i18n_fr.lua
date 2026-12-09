@@ -1,5 +1,6 @@
 return {
-    ["Yahtzee"]          = { fr = "Yam's", es = "Yahtzee", de = "Kniffel" },
+    ["Five Dice"]        = { fr = "Cinq dés", es = "Cinco dados", de = "Fünf Würfel" },
+    ["Five of a kind"]   = { fr = "Cinq identiques", es = "Cinco iguales", de = "Fünf Gleiche" },
     ["Classic five-dice game: roll, hold and fill your score sheet. Solo, hotseat or against the computer."] = { fr = "Le jeu de cinq dés classique : lancez, gardez, remplissez votre feuille de score. En solo, à plusieurs ou contre l'ordinateur.", es = "El clásico juego de cinco dados: lanza, guarda y rellena tu hoja de puntos. Solo, por turnos o contra el ordenador.", de = "Das klassische Spiel mit fünf Würfeln: würfeln, behalten, den Block ausfüllen. Allein, zu mehreren oder gegen den Computer." },
 
     -- Score sheet
@@ -16,7 +17,7 @@ return {
     ["Large straight"]   = { fr = "Grande suite", es = "Escalera larga", de = "Große Straße" },
     ["Chance"]           = { fr = "Chance", es = "Chance", de = "Chance" },
     ["Bonus (63+)"]      = { fr = "Prime (63+)", es = "Bono (63+)", de = "Bonus (63+)" },
-    ["Yahtzee bonus"]    = { fr = "Prime Yam's", es = "Bono Yahtzee", de = "Kniffel-Bonus" },
+    ["Five-of-a-kind bonus"] = { fr = "Prime cinq identiques", es = "Bono de cinco iguales", de = "Fünf-Gleiche-Bonus" },
     ["Total"]            = { fr = "Total", es = "Total", de = "Gesamt" },
 
     -- Players
@@ -37,7 +38,7 @@ return {
     ["Wait for the computer."] = { fr = "Attendez l'ordinateur.", es = "Espera al ordenador.", de = "Warte auf den Computer." },
     ["No rolls left: pick a box to score."] = { fr = "Plus de lancer : choisissez une case.", es = "No quedan tiradas: elige una casilla.", de = "Keine Würfe mehr: wähle ein Feld." },
     ["That box is already filled."] = { fr = "Cette case est déjà remplie.", es = "Esa casilla ya está llena.", de = "Dieses Feld ist schon belegt." },
-    ["Joker rule: this Yahtzee must go in another box."] = { fr = "Règle du joker : ce Yam's doit aller dans une autre case.", es = "Regla del comodín: este Yahtzee va en otra casilla.", de = "Joker-Regel: dieser Kniffel gehört in ein anderes Feld." },
+    ["Joker rule: this five of a kind must go in another box."] = { fr = "Règle du joker : ce cinq identiques doit aller dans une autre case.", es = "Regla del comodín: estos cinco iguales van en otra casilla.", de = "Joker-Regel: diese fünf Gleichen müssen in ein anderes Feld." },
     ["%1: %2 points. Tap again to score."] = { fr = "%1 : %2 points. Touchez à nouveau pour inscrire.", es = "%1: %2 puntos. Toca otra vez para anotar.", de = "%1: %2 Punkte. Nochmals tippen zum Eintragen." },
     ["%1 scored %2 in %3."] = { fr = "%1 inscrit %2 en %3.", es = "%1 anota %2 en %3.", de = "%1 trägt %2 bei %3 ein." },
     ["Game over! Score: %1"] = { fr = "Partie terminée ! Score : %1", es = "¡Fin de la partida! Puntos: %1", de = "Spiel vorbei! Punkte: %1" },

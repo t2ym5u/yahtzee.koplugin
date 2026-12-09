@@ -51,7 +51,7 @@ math.randomseed(os.time())
 
 local Yahtzee = PluginBase:extend{
     name      = "yahtzee",
-    menu_text = _("Yahtzee"),
+    menu_text = _("Five Dice"),
     menu_hint = "tools",
 }
 

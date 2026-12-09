@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.15] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- The game is now called **Five Dice** (Cinq dés, Cinco dados, Fünf Würfel),
+  and its 50-point box **Five of a kind**: the former names are trademarks.
+  Saved games, scores and settings are kept (same plugin id).
+
 ## [1.0.14] - 2026-12-09
 
 ### Changed

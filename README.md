@@ -1,6 +1,6 @@
-# Yahtzee — KOReader Plugin
+# Five Dice — KOReader Plugin
 
-> The classic five-dice game (Yam's in French): roll, hold, and fill your
+> The classic five-dice game (Cinq dés in French): roll, hold, and fill your
 > 13-box score sheet. Solo, hotseat for up to four, or against the computer.
 
 ## Screenshot
@@ -20,14 +20,15 @@ rounds every box is filled and the highest total wins.
 | Three / Four of a kind | sum of all five dice, with 3 / 4 alike |
 | Full house | 25 (three of one face + two of another) |
 | Small / Large straight | 30 (four in a row) / 40 (five in a row) |
-| Yahtzee | 50 (five alike) |
+| Five of a kind | 50 (five alike) |
 | Chance | sum of the dice |
 
-**Extra Yahtzees** (official Hasbro rules): once the Yahtzee box holds 50,
-each further Yahtzee earns a 100-point bonus and is placed by the *forced
+**Extra fives of a kind** (the usual tournament rules): once the Five of a
+kind box holds 50, each further five of a kind earns a 100-point bonus and is placed by the *forced
 Joker* rule — the matching upper box if it is empty; otherwise any lower
 box, at full value (25 / 30 / 40 for the full house and straights);
-otherwise any upper box for zero. A Yahtzee box scored 0 earns no bonus.
+otherwise any upper box for zero. A Five of a kind box scored 0 earns no
+bonus.
 
 ## Controls
 
@@ -58,7 +59,7 @@ over a game, plus a pull towards the upper bonus — greedy across turns,
 exact within one.
 
 Measured over 1000 simulated solo games: **average 240.7** (sd 60, min 113,
-max 622), upper bonus reached in 32 % of games, Yahtzee scored in 35 %.
+max 622), upper bonus reached in 32 % of games, Five of a kind scored in 35 %.
 Worst whole turn: 15 ms here (17 ms with the JIT off).
 
 ## License

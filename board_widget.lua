@@ -140,7 +140,7 @@ end
 function YahtzeeBoardWidget:_rowLabel(row)
     if row.kind == "cat" then return self.labels[row.cat] or row.cat end
     if row.kind == "upper_bonus" then return _("Bonus (63+)") end
-    if row.kind == "yahtzee_bonus" then return _("Yahtzee bonus") end
+    if row.kind == "yahtzee_bonus" then return _("Five-of-a-kind bonus") end
     if row.kind == "total" then return _("Total") end
     return ""
 end

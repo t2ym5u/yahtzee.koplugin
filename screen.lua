@@ -26,7 +26,7 @@ local YahtzeeBoardWidget = lrequire("board_widget")
 local YahtzeeAI          = lrequire("ai")
 
 local GAME_RULES_EN = _([[
-Yahtzee — Rules
+Five Dice — Rules
 
 Each turn, roll the five dice up to three times. After the first and second roll, tap the dice you want to keep: held dice are shown in black and stay put on the next roll. Then score the dice in one empty box of your sheet — tap the box once to see it highlighted, tap it again to confirm. The grey numbers show what each box would score. Every box must be filled once, even with a zero: after 13 rounds the highest total wins.
 
@@ -37,16 +37,16 @@ Lower section:
 • Full house: three of one face and two of another — 25.
 • Small straight: four consecutive faces — 30.
 • Large straight: five consecutive faces — 40.
-• Yahtzee: five identical dice — 50.
+• Five of a kind: five identical dice — 50.
 • Chance: any dice; scores their sum.
 
-Extra Yahtzees: once the Yahtzee box holds 50, every further Yahtzee earns a 100-point bonus. It must then go in the matching upper box if that one is empty; otherwise in any lower box, where it scores full value (25, 30 or 40 for the full house and straights); otherwise in any upper box for zero.
+Extra fives of a kind: once the Five of a kind box holds 50, every further five of a kind earns a 100-point bonus. It must then go in the matching upper box if that one is empty; otherwise in any lower box, where it scores full value (25, 30 or 40 for the full house and straights); otherwise in any upper box for zero.
 
 Players: from one to four, sharing the device, plus up to three computer players (title-bar menu). Alone, your best score is kept.
 ]])
 
 local GAME_RULES_FR = [[
-Yam's (Yahtzee) — Règles
+Cinq dés — Règles
 
 À chaque tour, lancez les cinq dés jusqu'à trois fois. Après le premier et le deuxième lancer, touchez les dés à garder : ils s'affichent en noir et ne bougent pas au lancer suivant. Inscrivez ensuite les dés dans une case vide de votre feuille — touchez la case une fois pour la surligner, une seconde fois pour valider. Les nombres gris indiquent ce que rapporterait chaque case. Chaque case doit être remplie une fois, même par un zéro : après 13 tours, le plus haut total l'emporte.
 
@@ -57,10 +57,10 @@ Section basse :
 • Full : trois dés d'une face et deux d'une autre — 25.
 • Petite suite : quatre faces consécutives — 30.
 • Grande suite : cinq faces consécutives — 40.
-• Yam's : cinq dés identiques — 50.
+• Cinq identiques : les cinq dés pareils — 50.
 • Chance : n'importe quels dés ; rapporte leur somme.
 
-Yam's supplémentaires : une fois la case Yam's remplie à 50, chaque nouveau Yam's rapporte une prime de 100 points. Il doit alors aller dans la case haute correspondante si elle est vide ; sinon dans n'importe quelle case basse, où il compte plein (25, 30 ou 40 pour le full et les suites) ; sinon dans une case haute, pour zéro.
+Cinq identiques supplémentaires : une fois la case Cinq identiques remplie à 50, chaque nouveau cinq identiques rapporte une prime de 100 points. Il doit alors aller dans la case haute correspondante si elle est vide ; sinon dans n'importe quelle case basse, où il compte plein (25, 30 ou 40 pour le full et les suites) ; sinon dans une case haute, pour zéro.
 
 Joueurs : de un à quatre sur le même appareil, plus jusqu'à trois joueurs ordinateur (menu de la barre de titre). En solo, votre meilleur score est conservé.
 ]]
@@ -74,7 +74,7 @@ local CAT_LABELS = {
     fours = _("Fours"), fives = _("Fives"), sixes = _("Sixes"),
     three_kind = _("Three of a kind"), four_kind = _("Four of a kind"),
     full_house = _("Full house"), small_straight = _("Small straight"),
-    large_straight = _("Large straight"), yahtzee = _("Yahtzee"),
+    large_straight = _("Large straight"), yahtzee = _("Five of a kind"),
     chance = _("Chance"),
 }
 
@@ -195,7 +195,7 @@ end
 function YahtzeeScreen:buildLayout()
     local is_landscape = self:isLandscape()
 
-    local title_bar = self:buildTitleBar(_("Yahtzee"), function()
+    local title_bar = self:buildTitleBar(_("Five Dice"), function()
         local items = {
             { text = _("New game"), callback = function() self:onNewGame() end },
             { text = T(_("Players: %1"), self:_humans()),
@@ -320,7 +320,7 @@ function YahtzeeScreen:onCategoryTap(cat)
         if board:currentPlayer().scores[cat] ~= nil then
             self:updateStatus(_("That box is already filled."))
         else
-            self:updateStatus(_("Joker rule: this Yahtzee must go in another box."))
+            self:updateStatus(_("Joker rule: this five of a kind must go in another box."))
         end
         return
     end
